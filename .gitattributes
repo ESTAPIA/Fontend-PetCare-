@@ -1,0 +1,11 @@
+# Normaliza el manejo de finales de línea; ajusta según tu flujo (Windows)
+* text=auto
+
+# Forzar LF para scripts y shell
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Binarios/executables no forzados
+*.png binary
+*.jpg binary
+*.jar binary

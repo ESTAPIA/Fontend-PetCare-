@@ -1,0 +1,109 @@
+# Node
+node_modules/
+
+# Environment variables
+.env
+.env.*.local
+.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+.pnp
+.pnp.js
+
+# React Native / Android / iOS
+android/.gradle/
+android/.idea/
+android/app/build/
+android/build/
+android/.cxx/
+android/.externalNativeBuild/
+android/local.properties
+.gradle/
+gradle/
+*.keystore
+*.jks
+android/app/debug.keystore
+
+ios/Pods/
+ios/build/
+ios/DerivedData/
+*.xcworkspace
+*.xcuserstate
+xcuserdata/
+
+# Xcode
+*.pbxuser
+!default.pbxproj
+*.mode1v3
+*.mode2v3
+
+# Build outputs
+build/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# Documentation (excluded from repository)
+docs/
+doc/
+
+# Environment variables
+.env
+.env.*.local
+.env.local
+
+# Editor/IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Misc
+.DS_Store
+Thumbs.db
+.bundle/
+.cache/
+yarn-error.log
+npm-debug.log
+
+# Fastlane & pods
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/build_*
+
+# Sentry / credentials
+.sentryclirc
+*.p12
+*.mobileprovision
+
+# Asegurar exclusión de archivos generados y carpetas CMake/NDK
+/android/app/.cxx/
+/android/app/.cxx/**
+
+# Prefab / prebuilts
+**/prefab/
+/**/prefab/
+/android/**/prefab/
+/android/**/prefab/**
+
+# Archivos ninja/log temporales
+*.ninja_log
+
+# APKs y archivos binarios
+*.apk
+*.aab
+*.ipa
+
+# Nota: si ya trackeaste estas carpetas, ejecutar:
+# git rm -r --cached .
+# git add .
+# git commit -m "Remove ignored files from index"
