@@ -2,22 +2,22 @@
 
 Aplicación móvil para gestión integral del cuidado de mascotas, desarrollada con React Native.
 
-## 📋 Descripción
+##  Descripción
 
 PetCare es una aplicación móvil multiplataforma que permite a los dueños de mascotas gestionar de manera eficiente el cuidado de sus animales, incluyendo recordatorios de salud, planes de cuidado, localización de veterinarias cercanas y un asistente de chat con IA.
 
-## 🚀 Características principales
+##  Características principales
 
-- 🔐 Sistema de autenticación con recuperación de contraseña
-- 🐶 Gestión completa de mascotas (CRUD con imágenes)
-- 📅 Sistema de recordatorios con notificaciones push
-- 📋 Planes de cuidado personalizados
-- 🗺️ Mapa de veterinarias cercanas con Google Maps
-- 💬 Chat con asistente IA integrado
-- 🎨 Modo claro/oscuro
-- 📱 Soporte para Android e iOS
+-  Sistema de autenticación con recuperación de contraseña
+-  Gestión completa de mascotas (CRUD con imágenes)
+-  Sistema de recordatorios con notificaciones push
+-  Planes de cuidado personalizados
+-  Mapa de veterinarias cercanas con Google Maps
+-  Chat con asistente IA integrado
+-  Modo claro/oscuro
+-  Soporte para Android
 
-## 🛠️ Stack tecnológico
+##  Stack tecnológico
 
 - **Framework:** React Native 0.82
 - **Lenguaje:** TypeScript
@@ -28,7 +28,7 @@ PetCare es una aplicación móvil multiplataforma que permite a los dueños de m
 - **Estado local:** AsyncStorage
 - **Gestos:** React Native Gesture Handler + Reanimated
 
-## 📦 Prerequisitos
+##  Prerequisitos
 
 - Node.js >= 20
 - React Native CLI
@@ -36,7 +36,7 @@ PetCare es una aplicación móvil multiplataforma que permite a los dueños de m
 - Xcode (para iOS, solo en macOS)
 - JDK 21
 
-## ⚙️ Instalación
+##  Instalación
 
 1. **Clonar el repositorio:**
    ```bash
@@ -84,7 +84,7 @@ npm run ios
 npm start
 ```
 
-## 🔧 Scripts disponibles
+##  Scripts disponibles
 
 - `npm run android` - Ejecutar en Android
 - `npm run ios` - Ejecutar en iOS
@@ -92,7 +92,7 @@ npm start
 - `npm run lint` - Ejecutar ESLint
 - `npm test` - Ejecutar tests con Jest
 
-## 📁 Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 src/
@@ -107,7 +107,7 @@ src/
 └── services/        # Servicios API y lógica de negocio
 ```
 
-## 🔑 Configuración de API Keys
+##  Configuración de API Keys
 
 ### Google Maps API Key
 
@@ -123,7 +123,7 @@ src/
 
 El backend debe estar ejecutándose y accesible. Configura la URL completa en `API_BASE_URL`.
 
-## 📱 Generación de APK
+##  Generación de APK
 
 Para generar un APK de prueba:
 
@@ -135,27 +135,13 @@ cd android
 
 El APK se generará en: `android/app/build/outputs/apk/release/`
 
-## 🤝 Contribución
-
-Las contribuciones son bienvenidas. Por favor:
-
-1. Crea un fork del proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/nueva-funcionalidad`)
-3. Commit tus cambios (`git commit -m 'Agregar nueva funcionalidad'`)
-4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
-5. Abre un Pull Request
 
 ## 📄 Licencia
 
 Este proyecto es privado y de uso exclusivo del equipo de desarrollo de PetCare.
 
-## 📞 Soporte
-
-Para reportar problemas o solicitar nuevas funcionalidades, abre un issue en el repositorio.
 
 ---
-
-Desarrollado con ❤️ para el cuidado de tus mascotas
 
 # Getting Started
 
